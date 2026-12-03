@@ -16,10 +16,9 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: var(--color-bg);
   border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-header);
 }
 
 .site-header__inner {
@@ -28,6 +27,19 @@
   justify-content: space-between;
   gap: var(--space-5);
   min-height: var(--header-h);
+}
+
+/* Zona de desenfoque bajo la barra: el texto se suaviza antes de pasar
+   detrás de ella, en vez de cortarse justo en el borde. */
+.site-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 1px);
+  height: 18px;
+  background: linear-gradient(to bottom, var(--color-bg), transparent);
+  pointer-events: none;
 }
 
 .brand {
@@ -39,8 +51,9 @@
 }
 
 .brand__mark {
-  width: 38px;
-  height: 38px;
+  display: block;
+  height: 46px;
+  width: auto;
   flex: none;
 }
 
@@ -89,6 +102,11 @@
 
 /* Menú móvil: solo se colapsa si JS está activo (mejora progresiva) */
 @media (max-width: 959px) {
+  .site-header .brand,
+  .nav-toggle {
+    flex-shrink: 0;
+  }
+
   .nav-toggle {
     display: inline-flex;
     align-items: center;
@@ -145,6 +163,43 @@
 
   .js .site-nav.is-open {
     display: flex;
+  }
+}
+
+@media (max-width: 479px) {
+  .site-header__inner {
+    gap: var(--space-3);
+  }
+
+  .site-header .brand {
+    gap: var(--space-2);
+  }
+
+  .site-header .brand__mark {
+    height: 36px;
+  }
+
+  .site-header .brand__name {
+    font-size: var(--fs-md);
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .nav-toggle {
+    position: relative;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+  }
+
+  .nav-toggle > span:not(.nav-toggle__bars) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
 

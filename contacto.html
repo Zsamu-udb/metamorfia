@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contacto | METAMORPHIA</title>
   <meta name="description" content="Escríbeme por WhatsApp para agendar tu primera sesión, presencial o virtual.">
+  <meta property="og:title" content="Contacto | METAMORPHIA">
+  <meta property="og:description" content="Escríbeme por WhatsApp para agendar tu primera sesión, presencial o virtual.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#F4EEE2">
   <link rel="icon" href="assets/logo/metamorphia-mark.svg" type="image/svg+xml">
 
@@ -21,24 +25,12 @@
 </head>
 <body>
 
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <symbol id="mark" viewBox="0 0 64 64">
-      <g id="mark-wing" fill="currentColor">
-        <path d="M33 30C38 15 53 9 60 16C63 24 56 32 47 35C41 37 36 35 33 33Z"/>
-        <path d="M33 35C41 36 52 39 52 47C52 55 43 58 39 52C35 47 34 41 33 37Z" fill-opacity=".7"/>
-      </g>
-      <use href="#mark-wing" transform="translate(64 0) scale(-1 1)"/>
-      <rect x="30.8" y="21" width="2.4" height="31" rx="1.2" fill="currentColor"/>
-      <path d="M32 22C31 16 28 13 25 12M32 22C33 16 36 13 39 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-    </symbol>
-  </svg>
-
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="index.html" aria-label="METAMORPHIA, ir al inicio">
-        <svg class="brand__mark" aria-hidden="true"><use href="#mark"/></svg>
+        <img class="brand__mark" src="assets/logo/metamorphia-logo.svg" alt="" width="52" height="46">
         <span class="brand__name">METAMORPHIA</span>
       </a>
 
@@ -56,7 +48,7 @@
           <li><a class="site-nav__link" href="testimonios.html">Testimonios</a></li>
           <li><a class="site-nav__link" href="contacto.html" aria-current="page">Contacto</a></li>
         </ul>
-        <a class="btn btn--primary btn--sm" href="https://wa.me/57XXXXXXXXXX?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20sesiones.">Escribir por WhatsApp</a>
+        <a class="btn btn--primary btn--sm" href="https://wa.me/573203583979?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20sesiones.">Escribir por WhatsApp</a>
       </nav>
     </div>
   </header>
@@ -67,18 +59,23 @@
         <div>
           <p class="page-head__kicker">Hablemos</p>
           <h1 class="section__title" style="margin-bottom: var(--space-4);">Contacto</h1>
+          <div class="hero__actions" style="margin-top: 0; margin-bottom: var(--space-5);">
+            <a class="btn btn--ghost" href="#formulario-consulta">
+              Rellena el formulario para tu consulta
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg>
+            </a>
+          </div>
           <p style="color: var(--color-text-muted); max-width: 46ch;">
-            La forma más rápida de escribirme es por WhatsApp. Cuéntame brevemente qué necesitas y te respondo
-            para agendar tu primera sesión.
+            Escríbeme por WhatsApp y cuéntame brevemente qué necesitas. Te responderé para agendar tu primera sesión.
           </p>
 
           <div class="contact-info">
-            <span>📍 Atención presencial y virtual</span>
-            <span>💬 Respuesta más ágil por WhatsApp</span>
+            <span>Atención presencial en Tunja, Boyacá, y virtual</span>
+            <a href="https://wa.me/573203583979">+57 320 358 3979</a>
           </div>
 
           <div class="hero__actions" style="margin-top:0;">
-            <a class="btn btn--primary" href="https://wa.me/57XXXXXXXXXX?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20sesiones.">
+            <a class="btn btn--primary" href="https://wa.me/573203583979?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20sesiones.">
               <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h16v11H10l-5 4v-4H4z"/></svg>
               Escríbeme por WhatsApp
             </a>
@@ -91,7 +88,41 @@
           </div>
         </div>
 
-        <div class="image-frame image-frame--wide">Mapa o foto — por definir</div>
+        <figure class="contact-photo">
+          <picture>
+            <source srcset="assets/img/psicologa/escena-acompanamiento.webp" type="image/webp">
+            <img class="contact-photo__image" src="assets/img/psicologa/escena-acompanamiento.jpg" alt="Escena de conversación: la psicóloga sostiene una tableta y un lápiz durante una conversación en un espacio cálido." width="1920" height="1080" loading="lazy" decoding="async">
+          </picture>
+          <figcaption>Un espacio de escucha, respeto y acompañamiento.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section section--alt" id="formulario-consulta" aria-labelledby="contact-form-title">
+      <div class="container contact-form-layout">
+        <div>
+          <p class="page-head__kicker">Tu primera consulta</p>
+          <h2 class="section__title" id="contact-form-title">Empecemos a conversar</h2>
+          <p class="contact-form-note">Para este primer contacto, no incluyas información clínica ni datos sensibles.</p>
+        </div>
+        <form class="contact-form" id="contact-form" aria-labelledby="contact-form-title">
+          <div class="contact-field">
+            <label for="contact-name">Nombre</label>
+            <input id="contact-name" name="name" type="text" autocomplete="given-name" required maxlength="80">
+          </div>
+          <fieldset class="contact-modalities">
+            <legend>Modalidad de atención</legend>
+            <label><input type="radio" name="modality" value="Presencial en Tunja" required> Presencial en Tunja</label>
+            <label><input type="radio" name="modality" value="Virtual" required> Virtual</label>
+            <label><input type="radio" name="modality" value="Por definir" required> Por definir</label>
+          </fieldset>
+          <div class="contact-field">
+            <label for="contact-message">Mensaje <span class="contact-form-note">(opcional)</span></label>
+            <textarea id="contact-message" name="message" rows="4" maxlength="1000"></textarea>
+          </div>
+          <button class="btn btn--primary" type="submit">Continuar en WhatsApp</button>
+          <p class="contact-form-note" id="contact-status" role="status" hidden>Tu mensaje está preparado; debes enviarlo en WhatsApp. <a id="contact-fallback" target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a></p>
+          <noscript><p>Escríbeme directamente al <a href="https://wa.me/573203583979">+57 320 358 3979</a>.</p></noscript>
+        </form>
       </div>
     </section>
   </main>
@@ -100,14 +131,14 @@
     <div class="container site-footer__grid">
       <div class="site-footer__brand">
         <a class="brand" href="index.html" aria-label="METAMORPHIA, volver al inicio">
-          <svg class="brand__mark" aria-hidden="true"><use href="#mark"/></svg>
+          <img class="brand__mark" src="assets/logo/metamorphia-logo-claro.svg" alt="" width="52" height="46">
           <span class="brand__name">METAMORPHIA</span>
         </a>
         <p class="site-footer__tagline">Acompañamiento emocional y psicología clínica.</p>
       </div>
 
       <nav aria-label="Secciones del sitio">
-        <h2 class="site-footer__heading">Explorar</h2>
+        <h2 class="site-footer__heading">Secciones</h2>
         <ul class="site-footer__list">
           <li><a href="sobre-mi.html">Sobre mí</a></li>
           <li><a href="servicios.html">Servicios</a></li>
@@ -120,8 +151,8 @@
       <div>
         <h2 class="site-footer__heading">Escríbeme</h2>
         <ul class="site-footer__list">
-          <li><a href="https://wa.me/57XXXXXXXXXX?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20sesiones.">WhatsApp</a></li>
-          <li>Atención presencial y virtual</li>
+          <li><a href="https://wa.me/573203583979?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20sesiones.">WhatsApp · +57 320 358 3979</a></li>
+          <li>Atención presencial en Tunja, Boyacá, y virtual</li>
         </ul>
       </div>
     </div>
@@ -131,6 +162,10 @@
       <a href="#">Política de tratamiento de datos</a>
     </div>
   </footer>
+
+  <a class="btn btn--primary whatsapp-float" href="https://wa.me/573203583979?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20sesiones." target="_blank" rel="noopener noreferrer" aria-label="Escribir a Lina por WhatsApp" title="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.1-4.8A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 7.5c-.8 1.6.8 4 2.3 5.4s3.7 2.5 5.1 1.6l.6-1.4-2.3-1-1 1c-1.5-.6-2.6-1.7-3.2-3.1l.8-1-1-2Z"/></svg>
+  </a>
 
   <script src="js/main.js" defer></script>
 </body>
